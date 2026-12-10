@@ -127,8 +127,8 @@ val goDir = File(rootDir, "external/go")
 val goSrcDir = File(goDir, "src")
 val goBinDir = File(goDir, "bin")
 
-// 69: arm64 only
-val abis = arrayOf("arm64-v8a")
+// 69: arm64 for phones, x86_64 for the virtual test phone on GitHub
+val abis = arrayOf("arm64-v8a", "x86_64")
 
 val isWindows = DefaultNativePlatform.getCurrentOperatingSystem().isWindows
 val exeExt = if (isWindows) ".exe" else ""
